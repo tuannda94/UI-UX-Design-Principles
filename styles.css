@@ -1,0 +1,135 @@
+/* ============================= */
+/* Root Variables */
+/* ============================= */
+:root {
+    --primary: #2C3E50;
+    --accent: #E67E22;
+    --light: #F4F6F7;
+    --dark: #1A252F;
+    --font-main: 'Segoe UI', sans-serif;
+}
+
+/* ============================= */
+/* Reset */
+/* ============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ============================= */
+/* Global Styles */
+/* ============================= */
+body {
+    font-family: var(--font-main);
+    line-height: 1.6;
+    background: var(--light);
+    color: var(--primary);
+}
+
+section {
+    padding: 4rem 10%;
+}
+
+h1, h2 {
+    margin-bottom: 1rem;
+}
+
+/* ============================= */
+/* Hero Section */
+/* ============================= */
+.hero {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 5rem 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+/* ============================= */
+/* Portfolio Grid */
+/* ============================= */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    background: white;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--primary);
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    color: var(--accent);
+}
+
+/* ============================= */
+/* Contact Form */
+/* ============================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input, textarea {
+    padding: 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+button {
+    padding: 0.8rem;
+    border: none;
+    background: var(--accent);
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #cf711f;
+}
+
+/* ============================= */
+/* Footer */
+/* ============================= */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: var(--dark);
+    color: white;
+}
+
+/* ============================= */
+/* Animations */
+/* ============================= */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
